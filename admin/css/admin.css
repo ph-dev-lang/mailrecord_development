@@ -1,0 +1,2303 @@
+/**
+ * MailRecord Admin Styles
+ *
+ * @package MailRecord
+ */
+
+/* General layout */
+.wrap.mailrecord-dashboard,
+.wrap.mailrecord-submissions,
+.wrap.mailrecord-email-logs,
+.wrap.mailrecord-failed-emails,
+.wrap.mailrecord-integrations,
+.wrap.mailrecord-settings {
+    margin-top: 20px;
+}
+
+/* Page headings */
+.wrap.mailrecord-dashboard>h1,
+.wrap.mailrecord-submissions>h1,
+.wrap.mailrecord-email-logs>h1,
+.wrap.mailrecord-failed-emails>h1,
+.wrap.mailrecord-integrations>h1,
+.wrap.mailrecord-settings>h1 {
+    margin-bottom: 18px;
+}
+
+/* Dashboard */
+.mailrecord-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px !important;
+    max-width: 1200px;
+    margin-top: 24px !important;
+}
+
+.mailrecord-dashboard-grid .card {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+    padding: 22px !important;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.mailrecord-dashboard-grid .card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+    transform: translateY(-2px);
+}
+
+.mailrecord-dashboard-grid .card h2 {
+    font-size: 14px !important;
+    font-weight: 600;
+    color: #50575e;
+}
+
+.mailrecord-dashboard-grid .card p:nth-of-type(1) {
+    font-size: 30px !important;
+    font-weight: 700 !important;
+    color: #1d2327;
+}
+
+.mailrecord-dashboard-grid .card p:last-child {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #646970;
+}
+
+/* Admin tables */
+.mailrecord-submissions .wp-list-table,
+.mailrecord-email-logs .wp-list-table,
+.mailrecord-failed-emails .wp-list-table,
+.mailrecord-integrations .wp-list-table {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.mailrecord-submissions .wp-list-table th,
+.mailrecord-email-logs .wp-list-table th,
+.mailrecord-failed-emails .wp-list-table th,
+.mailrecord-integrations .wp-list-table th {
+    font-weight: 600;
+}
+
+.mailrecord-submissions .wp-list-table td,
+.mailrecord-email-logs .wp-list-table td,
+.mailrecord-failed-emails .wp-list-table td,
+.mailrecord-integrations .wp-list-table td {
+    vertical-align: middle;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+/* Bulk action toolbar */
+.mailrecord-submissions .tablenav.top,
+.mailrecord-failed-emails .tablenav.top {
+    margin: 12px 0 !important;
+}
+
+.mailrecord-submissions .tablenav .actions,
+.mailrecord-failed-emails .tablenav .actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.mailrecord-submissions .tablenav select,
+.mailrecord-failed-emails .tablenav select {
+    min-width: 150px;
+}
+
+/* Search and filter forms */
+.mailrecord-submissions form,
+.mailrecord-email-logs form,
+.mailrecord-failed-emails form {
+    margin-bottom: 16px;
+}
+
+.mailrecord-submissions input.regular-text,
+.mailrecord-email-logs input.regular-text,
+.mailrecord-failed-emails input.regular-text {
+    min-height: 34px;
+}
+
+/* Buttons */
+.mailrecord-submissions .button,
+.mailrecord-email-logs .button,
+.mailrecord-failed-emails .button,
+.mailrecord-integrations .button {
+    transition: background-color 0.15s ease;
+}
+
+.mailrecord-submissions .button-link-delete,
+.mailrecord-email-logs .button-link-delete,
+.mailrecord-failed-emails .button-link-delete {
+    color: #b32d2e;
+}
+
+.mailrecord-submissions .button-link-delete:hover,
+.mailrecord-email-logs .button-link-delete:hover,
+.mailrecord-failed-emails .button-link-delete:hover {
+    color: #8a2424;
+}
+
+/* Pagination */
+.mailrecord-submissions .tablenav-pages,
+.mailrecord-email-logs .tablenav-pages,
+.mailrecord-failed-emails .tablenav-pages {
+    margin-top: 8px;
+}
+
+.mailrecord-submissions .tablenav-pages a,
+.mailrecord-email-logs .tablenav-pages a,
+.mailrecord-failed-emails .tablenav-pages a {
+    border-radius: 3px;
+}
+
+/* Settings form */
+.mailrecord-settings .form-table th {
+    width: 220px;
+}
+
+.mailrecord-settings .form-table td {
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+/* Responsive dashboard */
+@media screen and (max-width: 1200px) {
+    .mailrecord-dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile admin */
+@media screen and (max-width: 782px) {
+    .mailrecord-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mailrecord-dashboard-grid .card {
+        padding: 16px !important;
+    }
+
+    .mailrecord-dashboard-grid .card p:nth-of-type(1) {
+        font-size: 26px !important;
+    }
+
+    .mailrecord-settings .form-table th {
+        width: auto;
+    }
+
+    .mailrecord-submissions .tablenav .actions,
+    .mailrecord-failed-emails .tablenav .actions {
+        align-items: stretch;
+    }
+
+    .mailrecord-submissions .tablenav select,
+    .mailrecord-failed-emails .tablenav select {
+        min-height: 40px;
+    }
+}
+
+
+/* =========================================
+   MailRecord Dashboard Improvements
+========================================= */
+
+.mailrecord-dashboard {
+    max-width: 1500px;
+}
+
+.mailrecord-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+    margin: 24px 0;
+}
+
+.mailrecord-dashboard .mailrecord-stat-card {
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+    background: #fff;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.mailrecord-dashboard .mailrecord-stat-card:hover {
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+}
+
+.mailrecord-dashboard .mailrecord-stat-number {
+    font-size: 32px !important;
+    font-weight: 700 !important;
+    line-height: 1.3;
+    margin: 0 0 12px !important;
+}
+
+.mailrecord-dashboard .mailrecord-stat-number a {
+    text-decoration: none;
+    color: #2271b1;
+}
+
+.mailrecord-dashboard .mailrecord-stat-number a:hover {
+    color: #135e96;
+}
+
+.mailrecord-dashboard-section {
+    margin-top: 30px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+}
+
+.mailrecord-dashboard-section h2 {
+    margin: 0 0 18px;
+    font-size: 18px;
+}
+
+.mailrecord-dashboard-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.mailrecord-dashboard-section-heading h2 {
+    margin: 0;
+}
+
+.mailrecord-quick-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+}
+
+.mailrecord-quick-action {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.mailrecord-quick-action:hover {
+    background: #fff;
+    border-color: #2271b1;
+}
+
+.mailrecord-quick-action .dashicons {
+    font-size: 22px;
+    width: 22px;
+    height: 22px;
+    color: #2271b1;
+}
+
+.mailrecord-dashboard-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.mailrecord-dashboard-table-wrap table {
+    min-width: 650px;
+}
+
+.mailrecord-dashboard-table-wrap th {
+    font-weight: 600;
+}
+
+.mailrecord-dashboard-table-wrap td {
+    vertical-align: middle;
+}
+
+.mailrecord-dashboard-refresh {
+    margin-top: 20px;
+    color: #646970;
+    font-size: 12px;
+}
+
+@media screen and (max-width: 782px) {
+    .mailrecord-dashboard-section {
+        padding: 14px;
+    }
+
+    .mailrecord-dashboard-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .mailrecord-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mailrecord-quick-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .mailrecord-dashboard-table-wrap table {
+        min-width: 600px;
+    }
+}
+
+
+/* =========================================
+   Submission Details Page
+========================================= */
+
+.mailrecord-submission-detail {
+    max-width: 1400px;
+}
+
+.mailrecord-detail-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0 24px;
+}
+
+.mailrecord-detail-delete-form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.mailrecord-detail-section {
+    margin: 22px 0;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+}
+
+.mailrecord-detail-section h2 {
+    margin: 0 0 18px;
+    font-size: 18px;
+}
+
+.mailrecord-detail-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.mailrecord-detail-table {
+    min-width: 600px;
+}
+
+.mailrecord-detail-table th {
+    font-weight: 600;
+}
+
+.mailrecord-detail-table td,
+.mailrecord-detail-table th {
+    vertical-align: top;
+    padding: 12px;
+}
+
+.mailrecord-detail-table tbody th {
+    width: 220px;
+}
+
+.mailrecord-field-value {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.mailrecord-nested-value {
+    margin: 0;
+    padding: 12px;
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+.mailrecord-scalar-value {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.mailrecord-empty-value {
+    color: #646970;
+    font-style: italic;
+}
+
+.mailrecord-email-status {
+    display: inline-block;
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    background: #f0f0f1;
+    color: #50575e;
+}
+
+.mailrecord-email-status-succeeded,
+.mailrecord-email-status-success {
+    background: #edfaef;
+    color: #176b2c;
+}
+
+.mailrecord-email-status-failed {
+    background: #fcf0f1;
+    color: #b32d2e;
+}
+
+.mailrecord-email-status-pending {
+    background: #fcf9e8;
+    color: #996800;
+}
+
+@media screen and (max-width: 782px) {
+    .mailrecord-detail-section {
+        padding: 14px;
+    }
+
+    .mailrecord-detail-table {
+        min-width: 550px;
+    }
+
+    .mailrecord-detail-actions {
+        align-items: flex-start;
+    }
+}
+
+
+/* =========================================
+   MailRecord Email Logs
+========================================= */
+
+.mailrecord-email-logs,
+.mailrecord-failed-emails {
+    max-width: 1500px;
+}
+
+.mailrecord-email-logs .wp-list-table,
+.mailrecord-failed-emails .wp-list-table {
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.mailrecord-email-logs .wp-list-table th,
+.mailrecord-failed-emails .wp-list-table th {
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.mailrecord-email-logs .wp-list-table td,
+.mailrecord-failed-emails .wp-list-table td {
+    vertical-align: middle;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.mailrecord-email-logs .wp-list-table tbody tr:hover,
+.mailrecord-failed-emails .wp-list-table tbody tr:hover {
+    background: #f6f7f7;
+}
+
+/* Sender and recipient text */
+.mailrecord-email-logs .wp-list-table td,
+.mailrecord-failed-emails .wp-list-table td {
+    overflow-wrap: anywhere;
+}
+
+/* Subjects */
+.mailrecord-email-logs .wp-list-table td:nth-child(4),
+.mailrecord-failed-emails .wp-list-table td:nth-child(5) {
+    min-width: 180px;
+    max-width: 320px;
+    overflow-wrap: anywhere;
+}
+
+/* Failed email error messages */
+.mailrecord-failed-emails .wp-list-table td:nth-child(6) {
+    min-width: 220px;
+    max-width: 420px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+/* Filter toolbar */
+.mailrecord-email-logs form,
+.mailrecord-failed-emails form {
+    margin-top: 18px;
+    margin-bottom: 18px;
+}
+
+.mailrecord-email-logs form input[type="search"],
+.mailrecord-failed-emails form input[type="search"] {
+    min-width: 260px;
+    max-width: 100%;
+}
+
+.mailrecord-email-logs form select,
+.mailrecord-failed-emails form select,
+.mailrecord-email-logs form input[type="date"],
+.mailrecord-failed-emails form input[type="date"] {
+    min-height: 34px;
+}
+
+/* Bulk actions */
+.mailrecord-failed-emails .tablenav.top {
+    padding: 10px 0;
+}
+
+.mailrecord-failed-emails .tablenav .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.mailrecord-failed-emails .tablenav select {
+    min-width: 150px;
+}
+
+/* Delete actions */
+.mailrecord-email-logs .button-link-delete,
+.mailrecord-failed-emails .button-link-delete {
+    color: #b32d2e;
+}
+
+.mailrecord-email-logs .button-link-delete:hover,
+.mailrecord-failed-emails .button-link-delete:hover {
+    color: #8a2424;
+}
+
+/* Pagination */
+.mailrecord-email-logs .tablenav-pages,
+.mailrecord-failed-emails .tablenav-pages {
+    margin-top: 16px;
+}
+
+.mailrecord-email-logs .tablenav-pages .page-numbers,
+.mailrecord-failed-emails .tablenav-pages .page-numbers {
+    margin: 0 2px;
+}
+
+/* Mobile */
+@media screen and (max-width: 782px) {
+
+    .mailrecord-email-logs form input[type="search"],
+    .mailrecord-failed-emails form input[type="search"] {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .mailrecord-failed-emails .tablenav .actions {
+        align-items: stretch;
+    }
+
+    .mailrecord-failed-emails .tablenav select {
+        min-height: 40px;
+    }
+}
+
+
+/* =========================================
+   MailRecord Settings Improvements
+========================================= */
+
+.mailrecord-settings h2 {
+    margin-top: 30px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #dcdcde;
+}
+
+.mailrecord-settings .form-table {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    padding: 10px 20px;
+}
+
+.mailrecord-settings .form-table th {
+    font-weight: 600;
+}
+
+.mailrecord-settings .form-table td {
+    padding: 18px 10px;
+}
+
+.mailrecord-settings input[type="number"] {
+    min-height: 36px;
+}
+
+.mailrecord-settings textarea {
+    max-width: 800px;
+}
+
+.mailrecord-settings input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+.mailrecord-settings .description {
+    margin-top: 8px;
+    line-height: 1.6;
+}
+
+@media screen and (max-width: 782px) {
+    .mailrecord-settings .form-table {
+        padding: 8px;
+    }
+
+    .mailrecord-settings .form-table td {
+        padding: 12px 8px;
+    }
+}
+
+/* MailRecord Integrations Page */
+.mailrecord-integrations {
+    margin-top: 20px;
+}
+
+.mailrecord-integration-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+    white-space: nowrap;
+}
+
+.mailrecord-status-ready {
+    color: #116329;
+    background: #dff5e5;
+}
+
+.mailrecord-status-disabled {
+    color: #646970;
+    background: #e9eaec;
+}
+
+.mailrecord-status-unavailable {
+    color: #646970;
+    background: #f0f0f1;
+}
+
+.mailrecord-status-warning {
+    color: #8a4b00;
+    background: #fff0d5;
+}
+
+.mailrecord-integrations table {
+    margin-top: 20px;
+}
+
+.mailrecord-integrations td {
+    vertical-align: middle;
+}
+
+.mailrecord-integrations .notice {
+    max-width: 1100px;
+}
+
+/**
+ * MailRecord Admin Styles
+ *
+ * @package MailRecord
+ */
+
+/* General layout */
+.wrap.mailrecord-dashboard,
+.wrap.mailrecord-submissions,
+.wrap.mailrecord-email-logs,
+.wrap.mailrecord-failed-emails,
+.wrap.mailrecord-integrations,
+.wrap.mailrecord-settings {
+    margin-top: 20px;
+}
+
+/* Page headings */
+.wrap.mailrecord-dashboard>h1,
+.wrap.mailrecord-submissions>h1,
+.wrap.mailrecord-email-logs>h1,
+.wrap.mailrecord-failed-emails>h1,
+.wrap.mailrecord-integrations>h1,
+.wrap.mailrecord-settings>h1 {
+    margin-bottom: 18px;
+}
+
+/* Dashboard */
+.mailrecord-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px !important;
+    max-width: 1200px;
+    margin-top: 24px !important;
+}
+
+.mailrecord-dashboard-grid .card {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+    padding: 22px !important;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.mailrecord-dashboard-grid .card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+    transform: translateY(-2px);
+}
+
+.mailrecord-dashboard-grid .card h2 {
+    font-size: 14px !important;
+    font-weight: 600;
+    color: #50575e;
+}
+
+.mailrecord-dashboard-grid .card p:nth-of-type(1) {
+    font-size: 30px !important;
+    font-weight: 700 !important;
+    color: #1d2327;
+}
+
+.mailrecord-dashboard-grid .card p:last-child {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #646970;
+}
+
+/* Admin tables */
+.mailrecord-submissions .wp-list-table,
+.mailrecord-email-logs .wp-list-table,
+.mailrecord-failed-emails .wp-list-table,
+.mailrecord-integrations .wp-list-table {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.mailrecord-submissions .wp-list-table th,
+.mailrecord-email-logs .wp-list-table th,
+.mailrecord-failed-emails .wp-list-table th,
+.mailrecord-integrations .wp-list-table th {
+    font-weight: 600;
+}
+
+.mailrecord-submissions .wp-list-table td,
+.mailrecord-email-logs .wp-list-table td,
+.mailrecord-failed-emails .wp-list-table td,
+.mailrecord-integrations .wp-list-table td {
+    vertical-align: middle;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+/* Bulk action toolbar */
+.mailrecord-submissions .tablenav.top,
+.mailrecord-failed-emails .tablenav.top {
+    margin: 12px 0 !important;
+}
+
+.mailrecord-submissions .tablenav .actions,
+.mailrecord-failed-emails .tablenav .actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.mailrecord-submissions .tablenav select,
+.mailrecord-failed-emails .tablenav select {
+    min-width: 150px;
+}
+
+/* Search and filter forms */
+.mailrecord-submissions form,
+.mailrecord-email-logs form,
+.mailrecord-failed-emails form {
+    margin-bottom: 16px;
+}
+
+.mailrecord-submissions input.regular-text,
+.mailrecord-email-logs input.regular-text,
+.mailrecord-failed-emails input.regular-text {
+    min-height: 34px;
+}
+
+/* Buttons */
+.mailrecord-submissions .button,
+.mailrecord-email-logs .button,
+.mailrecord-failed-emails .button,
+.mailrecord-integrations .button {
+    transition: background-color 0.15s ease;
+}
+
+.mailrecord-submissions .button-link-delete,
+.mailrecord-email-logs .button-link-delete,
+.mailrecord-failed-emails .button-link-delete {
+    color: #b32d2e;
+}
+
+.mailrecord-submissions .button-link-delete:hover,
+.mailrecord-email-logs .button-link-delete:hover,
+.mailrecord-failed-emails .button-link-delete:hover {
+    color: #8a2424;
+}
+
+/* Pagination */
+.mailrecord-submissions .tablenav-pages,
+.mailrecord-email-logs .tablenav-pages,
+.mailrecord-failed-emails .tablenav-pages {
+    margin-top: 8px;
+}
+
+.mailrecord-submissions .tablenav-pages a,
+.mailrecord-email-logs .tablenav-pages a,
+.mailrecord-failed-emails .tablenav-pages a {
+    border-radius: 3px;
+}
+
+/* Settings form */
+.mailrecord-settings .form-table th {
+    width: 220px;
+}
+
+.mailrecord-settings .form-table td {
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+/* Responsive dashboard */
+@media screen and (max-width: 1200px) {
+    .mailrecord-dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile admin */
+@media screen and (max-width: 782px) {
+    .mailrecord-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mailrecord-dashboard-grid .card {
+        padding: 16px !important;
+    }
+
+    .mailrecord-dashboard-grid .card p:nth-of-type(1) {
+        font-size: 26px !important;
+    }
+
+    .mailrecord-settings .form-table th {
+        width: auto;
+    }
+
+    .mailrecord-submissions .tablenav .actions,
+    .mailrecord-failed-emails .tablenav .actions {
+        align-items: stretch;
+    }
+
+    .mailrecord-submissions .tablenav select,
+    .mailrecord-failed-emails .tablenav select {
+        min-height: 40px;
+    }
+}
+
+
+/* =========================================
+   MailRecord Dashboard Improvements
+========================================= */
+
+.mailrecord-dashboard {
+    max-width: 1500px;
+}
+
+.mailrecord-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+    margin: 24px 0;
+}
+
+.mailrecord-dashboard .mailrecord-stat-card {
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+    background: #fff;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.mailrecord-dashboard .mailrecord-stat-card:hover {
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+}
+
+.mailrecord-dashboard .mailrecord-stat-number {
+    font-size: 32px !important;
+    font-weight: 700 !important;
+    line-height: 1.3;
+    margin: 0 0 12px !important;
+}
+
+.mailrecord-dashboard .mailrecord-stat-number a {
+    text-decoration: none;
+    color: #2271b1;
+}
+
+.mailrecord-dashboard .mailrecord-stat-number a:hover {
+    color: #135e96;
+}
+
+.mailrecord-dashboard-section {
+    margin-top: 30px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+}
+
+.mailrecord-dashboard-section h2 {
+    margin: 0 0 18px;
+    font-size: 18px;
+}
+
+.mailrecord-dashboard-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.mailrecord-dashboard-section-heading h2 {
+    margin: 0;
+}
+
+.mailrecord-quick-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+}
+
+.mailrecord-quick-action {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.mailrecord-quick-action:hover {
+    background: #fff;
+    border-color: #2271b1;
+}
+
+.mailrecord-quick-action .dashicons {
+    font-size: 22px;
+    width: 22px;
+    height: 22px;
+    color: #2271b1;
+}
+
+.mailrecord-dashboard-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.mailrecord-dashboard-table-wrap table {
+    min-width: 650px;
+}
+
+.mailrecord-dashboard-table-wrap th {
+    font-weight: 600;
+}
+
+.mailrecord-dashboard-table-wrap td {
+    vertical-align: middle;
+}
+
+.mailrecord-dashboard-refresh {
+    margin-top: 20px;
+    color: #646970;
+    font-size: 12px;
+}
+
+@media screen and (max-width: 782px) {
+    .mailrecord-dashboard-section {
+        padding: 14px;
+    }
+
+    .mailrecord-dashboard-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .mailrecord-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mailrecord-quick-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .mailrecord-dashboard-table-wrap table {
+        min-width: 600px;
+    }
+}
+
+
+/* =========================================
+   Submission Details Page
+========================================= */
+
+.mailrecord-submission-detail {
+    max-width: 1400px;
+}
+
+.mailrecord-detail-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0 24px;
+}
+
+.mailrecord-detail-delete-form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.mailrecord-detail-section {
+    margin: 22px 0;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+}
+
+.mailrecord-detail-section h2 {
+    margin: 0 0 18px;
+    font-size: 18px;
+}
+
+.mailrecord-detail-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.mailrecord-detail-table {
+    min-width: 600px;
+}
+
+.mailrecord-detail-table th {
+    font-weight: 600;
+}
+
+.mailrecord-detail-table td,
+.mailrecord-detail-table th {
+    vertical-align: top;
+    padding: 12px;
+}
+
+.mailrecord-detail-table tbody th {
+    width: 220px;
+}
+
+.mailrecord-field-value {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.mailrecord-nested-value {
+    margin: 0;
+    padding: 12px;
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+.mailrecord-scalar-value {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.mailrecord-empty-value {
+    color: #646970;
+    font-style: italic;
+}
+
+.mailrecord-email-status {
+    display: inline-block;
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    background: #f0f0f1;
+    color: #50575e;
+}
+
+.mailrecord-email-status-succeeded,
+.mailrecord-email-status-success {
+    background: #edfaef;
+    color: #176b2c;
+}
+
+.mailrecord-email-status-failed {
+    background: #fcf0f1;
+    color: #b32d2e;
+}
+
+.mailrecord-email-status-pending {
+    background: #fcf9e8;
+    color: #996800;
+}
+
+@media screen and (max-width: 782px) {
+    .mailrecord-detail-section {
+        padding: 14px;
+    }
+
+    .mailrecord-detail-table {
+        min-width: 550px;
+    }
+
+    .mailrecord-detail-actions {
+        align-items: flex-start;
+    }
+}
+
+
+/* =========================================
+   MailRecord Email Logs
+========================================= */
+
+.mailrecord-email-logs,
+.mailrecord-failed-emails {
+    max-width: 1500px;
+}
+
+.mailrecord-email-logs .wp-list-table,
+.mailrecord-failed-emails .wp-list-table {
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.mailrecord-email-logs .wp-list-table th,
+.mailrecord-failed-emails .wp-list-table th {
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.mailrecord-email-logs .wp-list-table td,
+.mailrecord-failed-emails .wp-list-table td {
+    vertical-align: middle;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.mailrecord-email-logs .wp-list-table tbody tr:hover,
+.mailrecord-failed-emails .wp-list-table tbody tr:hover {
+    background: #f6f7f7;
+}
+
+/* Sender and recipient text */
+.mailrecord-email-logs .wp-list-table td,
+.mailrecord-failed-emails .wp-list-table td {
+    overflow-wrap: anywhere;
+}
+
+/* Subjects */
+.mailrecord-email-logs .wp-list-table td:nth-child(4),
+.mailrecord-failed-emails .wp-list-table td:nth-child(5) {
+    min-width: 180px;
+    max-width: 320px;
+    overflow-wrap: anywhere;
+}
+
+/* Failed email error messages */
+.mailrecord-failed-emails .wp-list-table td:nth-child(6) {
+    min-width: 220px;
+    max-width: 420px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+/* Filter toolbar */
+.mailrecord-email-logs form,
+.mailrecord-failed-emails form {
+    margin-top: 18px;
+    margin-bottom: 18px;
+}
+
+.mailrecord-email-logs form input[type="search"],
+.mailrecord-failed-emails form input[type="search"] {
+    min-width: 260px;
+    max-width: 100%;
+}
+
+.mailrecord-email-logs form select,
+.mailrecord-failed-emails form select,
+.mailrecord-email-logs form input[type="date"],
+.mailrecord-failed-emails form input[type="date"] {
+    min-height: 34px;
+}
+
+/* Bulk actions */
+.mailrecord-failed-emails .tablenav.top {
+    padding: 10px 0;
+}
+
+.mailrecord-failed-emails .tablenav .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.mailrecord-failed-emails .tablenav select {
+    min-width: 150px;
+}
+
+/* Delete actions */
+.mailrecord-email-logs .button-link-delete,
+.mailrecord-failed-emails .button-link-delete {
+    color: #b32d2e;
+}
+
+.mailrecord-email-logs .button-link-delete:hover,
+.mailrecord-failed-emails .button-link-delete:hover {
+    color: #8a2424;
+}
+
+/* Pagination */
+.mailrecord-email-logs .tablenav-pages,
+.mailrecord-failed-emails .tablenav-pages {
+    margin-top: 16px;
+}
+
+.mailrecord-email-logs .tablenav-pages .page-numbers,
+.mailrecord-failed-emails .tablenav-pages .page-numbers {
+    margin: 0 2px;
+}
+
+/* Mobile */
+@media screen and (max-width: 782px) {
+
+    .mailrecord-email-logs form input[type="search"],
+    .mailrecord-failed-emails form input[type="search"] {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .mailrecord-failed-emails .tablenav .actions {
+        align-items: stretch;
+    }
+
+    .mailrecord-failed-emails .tablenav select {
+        min-height: 40px;
+    }
+}
+
+
+/* =========================================
+   MailRecord Settings Improvements
+========================================= */
+
+.mailrecord-settings h2 {
+    margin-top: 30px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #dcdcde;
+}
+
+.mailrecord-settings .form-table {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    padding: 10px 20px;
+}
+
+.mailrecord-settings .form-table th {
+    font-weight: 600;
+}
+
+.mailrecord-settings .form-table td {
+    padding: 18px 10px;
+}
+
+.mailrecord-settings input[type="number"] {
+    min-height: 36px;
+}
+
+.mailrecord-settings textarea {
+    max-width: 800px;
+}
+
+.mailrecord-settings input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+.mailrecord-settings .description {
+    margin-top: 8px;
+    line-height: 1.6;
+}
+
+@media screen and (max-width: 782px) {
+    .mailrecord-settings .form-table {
+        padding: 8px;
+    }
+
+    .mailrecord-settings .form-table td {
+        padding: 12px 8px;
+    }
+}
+
+/* MailRecord Integrations Page */
+.mailrecord-integrations {
+    margin-top: 20px;
+}
+
+.mailrecord-integration-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+    white-space: nowrap;
+}
+
+.mailrecord-status-ready {
+    color: #116329;
+    background: #dff5e5;
+}
+
+.mailrecord-status-disabled {
+    color: #646970;
+    background: #e9eaec;
+}
+
+.mailrecord-status-unavailable {
+    color: #646970;
+    background: #f0f0f1;
+}
+
+.mailrecord-status-warning {
+    color: #8a4b00;
+    background: #fff0d5;
+}
+
+.mailrecord-integrations table {
+    margin-top: 20px;
+}
+
+.mailrecord-integrations td {
+    vertical-align: middle;
+}
+
+.mailrecord-integrations .notice {
+    max-width: 1100px;
+}
+
+/* Dashboard date-range filter */
+.mailrecord-dashboard-period-filter {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 18px 0 10px;
+    padding: 14px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    max-width: 600px;
+}
+
+.mailrecord-dashboard-period-filter label {
+    font-weight: 600;
+}
+
+.mailrecord-dashboard-period-filter select {
+    min-width: 170px;
+}
+
+@media screen and (max-width: 782px) {
+    .mailrecord-dashboard-period-filter {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .mailrecord-dashboard-period-filter select,
+    .mailrecord-dashboard-period-filter .button {
+        min-height: 40px;
+    }
+}
+
+/**
+ * MailRecord Admin Styles
+ *
+ * @package MailRecord
+ */
+
+/* General layout */
+.wrap.mailrecord-dashboard,
+.wrap.mailrecord-submissions,
+.wrap.mailrecord-email-logs,
+.wrap.mailrecord-failed-emails,
+.wrap.mailrecord-integrations,
+.wrap.mailrecord-settings {
+    margin-top: 20px;
+}
+
+/* Page headings */
+.wrap.mailrecord-dashboard>h1,
+.wrap.mailrecord-submissions>h1,
+.wrap.mailrecord-email-logs>h1,
+.wrap.mailrecord-failed-emails>h1,
+.wrap.mailrecord-integrations>h1,
+.wrap.mailrecord-settings>h1 {
+    margin-bottom: 18px;
+}
+
+/* Dashboard */
+.mailrecord-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px !important;
+    max-width: 1200px;
+    margin-top: 24px !important;
+}
+
+.mailrecord-dashboard-grid .card {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+    padding: 22px !important;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.mailrecord-dashboard-grid .card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+    transform: translateY(-2px);
+}
+
+.mailrecord-dashboard-grid .card h2 {
+    font-size: 14px !important;
+    font-weight: 600;
+    color: #50575e;
+}
+
+.mailrecord-dashboard-grid .card p:nth-of-type(1) {
+    font-size: 30px !important;
+    font-weight: 700 !important;
+    color: #1d2327;
+}
+
+.mailrecord-dashboard-grid .card p:last-child {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #646970;
+}
+
+/* Admin tables */
+.mailrecord-submissions .wp-list-table,
+.mailrecord-email-logs .wp-list-table,
+.mailrecord-failed-emails .wp-list-table,
+.mailrecord-integrations .wp-list-table {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.mailrecord-submissions .wp-list-table th,
+.mailrecord-email-logs .wp-list-table th,
+.mailrecord-failed-emails .wp-list-table th,
+.mailrecord-integrations .wp-list-table th {
+    font-weight: 600;
+}
+
+.mailrecord-submissions .wp-list-table td,
+.mailrecord-email-logs .wp-list-table td,
+.mailrecord-failed-emails .wp-list-table td,
+.mailrecord-integrations .wp-list-table td {
+    vertical-align: middle;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+/* Bulk action toolbar */
+.mailrecord-submissions .tablenav.top,
+.mailrecord-failed-emails .tablenav.top {
+    margin: 12px 0 !important;
+}
+
+.mailrecord-submissions .tablenav .actions,
+.mailrecord-failed-emails .tablenav .actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.mailrecord-submissions .tablenav select,
+.mailrecord-failed-emails .tablenav select {
+    min-width: 150px;
+}
+
+/* Search and filter forms */
+.mailrecord-submissions form,
+.mailrecord-email-logs form,
+.mailrecord-failed-emails form {
+    margin-bottom: 16px;
+}
+
+.mailrecord-submissions input.regular-text,
+.mailrecord-email-logs input.regular-text,
+.mailrecord-failed-emails input.regular-text {
+    min-height: 34px;
+}
+
+/* Buttons */
+.mailrecord-submissions .button,
+.mailrecord-email-logs .button,
+.mailrecord-failed-emails .button,
+.mailrecord-integrations .button {
+    transition: background-color 0.15s ease;
+}
+
+.mailrecord-submissions .button-link-delete,
+.mailrecord-email-logs .button-link-delete,
+.mailrecord-failed-emails .button-link-delete {
+    color: #b32d2e;
+}
+
+.mailrecord-submissions .button-link-delete:hover,
+.mailrecord-email-logs .button-link-delete:hover,
+.mailrecord-failed-emails .button-link-delete:hover {
+    color: #8a2424;
+}
+
+/* Pagination */
+.mailrecord-submissions .tablenav-pages,
+.mailrecord-email-logs .tablenav-pages,
+.mailrecord-failed-emails .tablenav-pages {
+    margin-top: 8px;
+}
+
+.mailrecord-submissions .tablenav-pages a,
+.mailrecord-email-logs .tablenav-pages a,
+.mailrecord-failed-emails .tablenav-pages a {
+    border-radius: 3px;
+}
+
+/* Settings form */
+.mailrecord-settings .form-table th {
+    width: 220px;
+}
+
+.mailrecord-settings .form-table td {
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+/* Responsive dashboard */
+@media screen and (max-width: 1200px) {
+    .mailrecord-dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile admin */
+@media screen and (max-width: 782px) {
+    .mailrecord-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mailrecord-dashboard-grid .card {
+        padding: 16px !important;
+    }
+
+    .mailrecord-dashboard-grid .card p:nth-of-type(1) {
+        font-size: 26px !important;
+    }
+
+    .mailrecord-settings .form-table th {
+        width: auto;
+    }
+
+    .mailrecord-submissions .tablenav .actions,
+    .mailrecord-failed-emails .tablenav .actions {
+        align-items: stretch;
+    }
+
+    .mailrecord-submissions .tablenav select,
+    .mailrecord-failed-emails .tablenav select {
+        min-height: 40px;
+    }
+}
+
+
+/* =========================================
+   MailRecord Dashboard Improvements
+========================================= */
+
+.mailrecord-dashboard {
+    max-width: 1500px;
+}
+
+.mailrecord-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+    margin: 24px 0;
+}
+
+.mailrecord-dashboard .mailrecord-stat-card {
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+    background: #fff;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.mailrecord-dashboard .mailrecord-stat-card:hover {
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+}
+
+.mailrecord-dashboard .mailrecord-stat-number {
+    font-size: 32px !important;
+    font-weight: 700 !important;
+    line-height: 1.3;
+    margin: 0 0 12px !important;
+}
+
+.mailrecord-dashboard .mailrecord-stat-number a {
+    text-decoration: none;
+    color: #2271b1;
+}
+
+.mailrecord-dashboard .mailrecord-stat-number a:hover {
+    color: #135e96;
+}
+
+.mailrecord-dashboard-section {
+    margin-top: 30px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+}
+
+.mailrecord-dashboard-section h2 {
+    margin: 0 0 18px;
+    font-size: 18px;
+}
+
+.mailrecord-dashboard-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.mailrecord-dashboard-section-heading h2 {
+    margin: 0;
+}
+
+.mailrecord-quick-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+}
+
+.mailrecord-quick-action {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.mailrecord-quick-action:hover {
+    background: #fff;
+    border-color: #2271b1;
+}
+
+.mailrecord-quick-action .dashicons {
+    font-size: 22px;
+    width: 22px;
+    height: 22px;
+    color: #2271b1;
+}
+
+.mailrecord-dashboard-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.mailrecord-dashboard-table-wrap table {
+    min-width: 650px;
+}
+
+.mailrecord-dashboard-table-wrap th {
+    font-weight: 600;
+}
+
+.mailrecord-dashboard-table-wrap td {
+    vertical-align: middle;
+}
+
+.mailrecord-dashboard-refresh {
+    margin-top: 20px;
+    color: #646970;
+    font-size: 12px;
+}
+
+@media screen and (max-width: 782px) {
+    .mailrecord-dashboard-section {
+        padding: 14px;
+    }
+
+    .mailrecord-dashboard-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .mailrecord-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mailrecord-quick-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .mailrecord-dashboard-table-wrap table {
+        min-width: 600px;
+    }
+}
+
+
+/* =========================================
+   Submission Details Page
+========================================= */
+
+.mailrecord-submission-detail {
+    max-width: 1400px;
+}
+
+.mailrecord-detail-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0 24px;
+}
+
+.mailrecord-detail-delete-form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.mailrecord-detail-section {
+    margin: 22px 0;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+}
+
+.mailrecord-detail-section h2 {
+    margin: 0 0 18px;
+    font-size: 18px;
+}
+
+.mailrecord-detail-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.mailrecord-detail-table {
+    min-width: 600px;
+}
+
+.mailrecord-detail-table th {
+    font-weight: 600;
+}
+
+.mailrecord-detail-table td,
+.mailrecord-detail-table th {
+    vertical-align: top;
+    padding: 12px;
+}
+
+.mailrecord-detail-table tbody th {
+    width: 220px;
+}
+
+.mailrecord-field-value {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.mailrecord-nested-value {
+    margin: 0;
+    padding: 12px;
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+.mailrecord-scalar-value {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.mailrecord-empty-value {
+    color: #646970;
+    font-style: italic;
+}
+
+.mailrecord-email-status {
+    display: inline-block;
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    background: #f0f0f1;
+    color: #50575e;
+}
+
+.mailrecord-email-status-succeeded,
+.mailrecord-email-status-success {
+    background: #edfaef;
+    color: #176b2c;
+}
+
+.mailrecord-email-status-failed {
+    background: #fcf0f1;
+    color: #b32d2e;
+}
+
+.mailrecord-email-status-pending {
+    background: #fcf9e8;
+    color: #996800;
+}
+
+@media screen and (max-width: 782px) {
+    .mailrecord-detail-section {
+        padding: 14px;
+    }
+
+    .mailrecord-detail-table {
+        min-width: 550px;
+    }
+
+    .mailrecord-detail-actions {
+        align-items: flex-start;
+    }
+}
+
+
+/* =========================================
+   MailRecord Email Logs
+========================================= */
+
+.mailrecord-email-logs,
+.mailrecord-failed-emails {
+    max-width: 1500px;
+}
+
+.mailrecord-email-logs .wp-list-table,
+.mailrecord-failed-emails .wp-list-table {
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.mailrecord-email-logs .wp-list-table th,
+.mailrecord-failed-emails .wp-list-table th {
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.mailrecord-email-logs .wp-list-table td,
+.mailrecord-failed-emails .wp-list-table td {
+    vertical-align: middle;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.mailrecord-email-logs .wp-list-table tbody tr:hover,
+.mailrecord-failed-emails .wp-list-table tbody tr:hover {
+    background: #f6f7f7;
+}
+
+/* Sender and recipient text */
+.mailrecord-email-logs .wp-list-table td,
+.mailrecord-failed-emails .wp-list-table td {
+    overflow-wrap: anywhere;
+}
+
+/* Subjects */
+.mailrecord-email-logs .wp-list-table td:nth-child(4),
+.mailrecord-failed-emails .wp-list-table td:nth-child(5) {
+    min-width: 180px;
+    max-width: 320px;
+    overflow-wrap: anywhere;
+}
+
+/* Failed email error messages */
+.mailrecord-failed-emails .wp-list-table td:nth-child(6) {
+    min-width: 220px;
+    max-width: 420px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+/* Filter toolbar */
+.mailrecord-email-logs form,
+.mailrecord-failed-emails form {
+    margin-top: 18px;
+    margin-bottom: 18px;
+}
+
+.mailrecord-email-logs form input[type="search"],
+.mailrecord-failed-emails form input[type="search"] {
+    min-width: 260px;
+    max-width: 100%;
+}
+
+.mailrecord-email-logs form select,
+.mailrecord-failed-emails form select,
+.mailrecord-email-logs form input[type="date"],
+.mailrecord-failed-emails form input[type="date"] {
+    min-height: 34px;
+}
+
+/* Bulk actions */
+.mailrecord-failed-emails .tablenav.top {
+    padding: 10px 0;
+}
+
+.mailrecord-failed-emails .tablenav .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.mailrecord-failed-emails .tablenav select {
+    min-width: 150px;
+}
+
+/* Delete actions */
+.mailrecord-email-logs .button-link-delete,
+.mailrecord-failed-emails .button-link-delete {
+    color: #b32d2e;
+}
+
+.mailrecord-email-logs .button-link-delete:hover,
+.mailrecord-failed-emails .button-link-delete:hover {
+    color: #8a2424;
+}
+
+/* Pagination */
+.mailrecord-email-logs .tablenav-pages,
+.mailrecord-failed-emails .tablenav-pages {
+    margin-top: 16px;
+}
+
+.mailrecord-email-logs .tablenav-pages .page-numbers,
+.mailrecord-failed-emails .tablenav-pages .page-numbers {
+    margin: 0 2px;
+}
+
+/* Mobile */
+@media screen and (max-width: 782px) {
+
+    .mailrecord-email-logs form input[type="search"],
+    .mailrecord-failed-emails form input[type="search"] {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .mailrecord-failed-emails .tablenav .actions {
+        align-items: stretch;
+    }
+
+    .mailrecord-failed-emails .tablenav select {
+        min-height: 40px;
+    }
+}
+
+
+/* =========================================
+   MailRecord Settings Improvements
+========================================= */
+
+.mailrecord-settings h2 {
+    margin-top: 30px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #dcdcde;
+}
+
+.mailrecord-settings .form-table {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    padding: 10px 20px;
+}
+
+.mailrecord-settings .form-table th {
+    font-weight: 600;
+}
+
+.mailrecord-settings .form-table td {
+    padding: 18px 10px;
+}
+
+.mailrecord-settings input[type="number"] {
+    min-height: 36px;
+}
+
+.mailrecord-settings textarea {
+    max-width: 800px;
+}
+
+.mailrecord-settings input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+.mailrecord-settings .description {
+    margin-top: 8px;
+    line-height: 1.6;
+}
+
+@media screen and (max-width: 782px) {
+    .mailrecord-settings .form-table {
+        padding: 8px;
+    }
+
+    .mailrecord-settings .form-table td {
+        padding: 12px 8px;
+    }
+}
+
+/* MailRecord Integrations Page */
+.mailrecord-integrations {
+    margin-top: 20px;
+}
+
+.mailrecord-integration-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+    white-space: nowrap;
+}
+
+.mailrecord-status-ready {
+    color: #116329;
+    background: #dff5e5;
+}
+
+.mailrecord-status-disabled {
+    color: #646970;
+    background: #e9eaec;
+}
+
+.mailrecord-status-unavailable {
+    color: #646970;
+    background: #f0f0f1;
+}
+
+.mailrecord-status-warning {
+    color: #8a4b00;
+    background: #fff0d5;
+}
+
+.mailrecord-integrations table {
+    margin-top: 20px;
+}
+
+.mailrecord-integrations td {
+    vertical-align: middle;
+}
+
+.mailrecord-integrations .notice {
+    max-width: 1100px;
+}
+
+/* Dashboard date-range filter */
+.mailrecord-dashboard-period-filter {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 18px 0 10px;
+    padding: 14px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    max-width: 600px;
+}
+
+.mailrecord-dashboard-period-filter label {
+    font-weight: 600;
+}
+
+.mailrecord-dashboard-period-filter select {
+    min-width: 170px;
+}
+
+@media screen and (max-width: 782px) {
+    .mailrecord-dashboard-period-filter {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .mailrecord-dashboard-period-filter select,
+    .mailrecord-dashboard-period-filter .button {
+        min-height: 40px;
+    }
+}
+
+
+/* MailRecord daily activity chart */
+.mailrecord-activity-chart {
+    overflow: hidden;
+}
+
+.mailrecord-chart-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 12px 0 18px;
+}
+
+.mailrecord-chart-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.mailrecord-chart-key {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+}
+
+.mailrecord-chart-submissions {
+    background: #2271b1;
+}
+
+.mailrecord-chart-emails {
+    background: #2e9b62;
+}
+
+.mailrecord-chart-columns {
+    display: flex;
+    align-items: stretch;
+    gap: 5px;
+    min-height: 190px;
+    overflow-x: auto;
+    padding: 8px 4px 0;
+    border-bottom: 1px solid #dcdcde;
+}
+
+.mailrecord-chart-day {
+    display: flex;
+    flex: 1 0 24px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    min-width: 24px;
+}
+
+.mailrecord-chart-bars {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 3px;
+    width: 100%;
+    height: 145px;
+}
+
+.mailrecord-chart-bar {
+    display: block;
+    width: min(42%, 14px);
+    min-height: 0;
+    border-radius: 3px 3px 0 0;
+}
+
+.mailrecord-chart-counts {
+    font-size: 10px;
+    line-height: 1.4;
+    text-align: center;
+    color: #646970;
+    margin-top: 4px;
+    white-space: nowrap;
+}
+
+.mailrecord-chart-label {
+    font-size: 11px;
+    line-height: 1.4;
+    text-align: center;
+    color: #50575e;
+    padding: 5px 0 7px;
+}
+
+@media (max-width: 782px) {
+    .mailrecord-chart-columns {
+        gap: 3px;
+    }
+
+    .mailrecord-chart-day {
+        flex-basis: 25px;
+    }
+
+    .mailrecord-chart-bars {
+        height: 115px;
+    }
+}
